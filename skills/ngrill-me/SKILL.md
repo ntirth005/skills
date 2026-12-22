@@ -1,5 +1,5 @@
 ---
-name: grill-me
+name: ngrill-me
 description: >-
   Align with the owner before writing design docs or editing code. Uses a
   single fresh-context subagent for local repo facts and cross-component search,
@@ -7,11 +7,11 @@ description: >-
   "local"), refines directions, and discusses big decisions one by one.
 ---
 
-# grill-me — Understand, Check What Exists, Confirm
+# ngrill-me — Understand, Check What Exists, Confirm
 
 ## Modes (trailing argument)
-- `grill-me` *(default)*: Local repo research + real-world web/GitHub search.
-- `grill-me local`: Local repo research only — **no web search**.
+- `ngrill-me` *(default)*: Local repo research + real-world web/GitHub search.
+- `ngrill-me local`: Local repo research only — **no web search**.
 
 ## Workflow
 

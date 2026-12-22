@@ -1,5 +1,5 @@
 ---
-name: get-ready
+name: nget-ready
 description: >-
   Cold-start a session in any repo: read START.md/resume points, component map,
   and recent git/decision history; verify whether docs match prior
@@ -7,7 +7,7 @@ description: >-
   model-tier check; ask before continuing; and execute directly on approval.
 ---
 
-# get-ready — New-Context Resume, Drift Audit & Stage Execution
+# nget-ready — New-Context Resume, Drift Audit & Stage Execution
 
 Strict read-only check until the owner explicitly approves continuing.
 
@@ -37,4 +37,4 @@ Strict read-only check until the owner explicitly approves continuing.
    - **Next Up (Preloaded):** Next stage/docs ready to run.
    - **Model Tier Check:** Keep current / Switch to stronger model / Optional step-down to standard model until Stage X.
    - **Gate:** Wait for explicit confirmation before acting (*"Ready at [Stage/Task]. Shall I continue from here?"* or *"Docs are behind on [X]. Update docs first, or continue directly?"*).
-   - When the owner confirms *"yes, continue"*, proceed directly into executing the preloaded stage (using Context7 for exact library/framework APIs, honest verification without lowering gates, `Built` vs. `Proven Live` reporting, overwriting `START.md` in place + updating component map and appending 1 TSV row to `decisions.tsv`, never logging to `AGENTS.md`, and asking before committing or pushing)—never tell the owner to invoke `implement` separately.
+   - When the owner confirms *"yes, continue"*, proceed directly into executing the preloaded stage (using Context7 for exact library/framework APIs, honest verification without lowering gates, `Built` vs. `Proven Live` reporting, overwriting `START.md` in place + updating component map and appending 1 TSV row to `decisions.tsv`, never logging to `AGENTS.md`, and asking before committing or pushing)—never tell the owner to invoke `nimplement` separately.

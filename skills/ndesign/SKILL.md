@@ -1,5 +1,5 @@
 ---
-name: design
+name: ndesign
 description: >-
   Create sequential, concern-separated design docs (docs/01-*.md, 02-*.md, ...)
   after alignment. Enforces one state authority, deep modules/seams,
@@ -7,11 +7,11 @@ description: >-
   stages before any code is written.
 ---
 
-# design — Staged, Concern-Separated Design
+# ndesign — Staged, Concern-Separated Design
 
 ## Modes (trailing argument)
-- `design` *(default)*: Use confirmed alignment (`grill-me`) + local repo truth. No web search.
-- `design web`: Also search external repos and established systems first (only if `grill-me` was skipped).
+- `ndesign` *(default)*: Use confirmed alignment (`ngrill-me`) + local repo truth. No web search.
+- `ndesign web`: Also search external repos and established systems first (only if `ngrill-me` was skipped).
 
 ## File Layout & Naming (No Fixed Doc Count)
 - **Match existing layout first:** If the repo already has design docs, follow its folder and numbering.

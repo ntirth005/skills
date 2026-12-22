@@ -1,5 +1,5 @@
 ---
-name: doubt
+name: ndoubt
 description: >-
   Fresh-context adversarial stress-test for incomplete design docs (before
   coding) and branches/diffs (before shipping). Probes claims against the real
@@ -7,7 +7,7 @@ description: >-
   breaches, and stops before any edit or next step until the owner confirms.
 ---
 
-# doubt — Fresh-Context Adversarial Audit
+# ndoubt — Fresh-Context Adversarial Audit
 
 Strict read-only diagnosis. **Never edit design docs, ADRs, or code—and never proceed into implementation—without asking the owner first.**
 
@@ -41,4 +41,4 @@ Re-read the actual doc/code before trusting any finding, then classify each item
   1. Which findings to fix vs. accept (and get explicit approval before editing any file),
   2. Whether to run a cross-model second opinion (passing stripped `Artifact + Contract` to another model/CLI — never run external CLIs without permission), and
   3. Even when zero blocking findings remain, ask explicitly before moving forward into implementation/coding.
-- **Bounded loop (`max 3 cycles`):** Only run Cycle 2 or 3 **after** owner-approved edits land. If Cycle 3 still surfaces structural holes, stop patching and recommend re-opening alignment (`grill-me`).
+- **Bounded loop (`max 3 cycles`):** Only run Cycle 2 or 3 **after** owner-approved edits land. If Cycle 3 still surfaces structural holes, stop patching and recommend re-opening alignment (`ngrill-me`).

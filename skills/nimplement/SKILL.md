@@ -1,5 +1,5 @@
 ---
-name: implement
+name: nimplement
 description: >-
   Implement inline plans, mid-term chat work, active design stages, or small
   refactors. Enforces cross-component reuse checks, optional "web" prior-art
@@ -7,11 +7,11 @@ description: >-
   decisions.tsv logging, and asking before committing or pushing.
 ---
 
-# implement — Inline & Mid-Term Implementation
+# nimplement — Inline & Mid-Term Implementation
 
 ## Modes (trailing argument)
-- `implement` *(default)*: Local repo wiring + active plan/design doc only. No web search.
-- `implement web`: Search external repos/libraries before finalizing an inline plan or coding; ask once whether to reuse what exists or proceed as planned.
+- `nimplement` *(default)*: Local repo wiring + active plan/design doc only. No web search.
+- `nimplement web`: Search external repos/libraries before finalizing an inline plan or coding; ask once whether to reuse what exists or proceed as planned.
 
 ## Workflow
 

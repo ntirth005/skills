@@ -7,7 +7,7 @@
     {
       "name": "n",
       "version": "1.0.0",
-      "description": "Six disciplined engineering skills (grill-me, design, get-ready, implement, debug, doubt) with cross-component reuse and honest verification gates.",
+      "description": "Six disciplined engineering skills (ngrill-me, ndesign, nget-ready, nimplement, ndebug, ndoubt) with cross-component reuse and honest verification gates.",
       "source": {
         "source": "local",
         "path": "./"

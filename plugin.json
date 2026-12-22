@@ -2,14 +2,14 @@
   "name": "n",
   "displayName": "n — AI Engineering Protocol Skills",
   "version": "1.0.0",
-  "description": "Six lifecycle engineering skills (grill-me, design, get-ready, implement, debug, doubt) built around cross-component reuse, honest verification gates, and zero-bloat START.md + grep-only decisions.tsv continuity.",
+  "description": "Six lifecycle engineering skills (ngrill-me, ndesign, nget-ready, nimplement, ndebug, ndoubt) built around cross-component reuse, honest verification gates, and zero-bloat START.md + grep-only decisions.tsv continuity.",
   "author": {
     "name": "Naumisharanya Tirth"
   },
   "repository": "https://github.com/ntirth005/skills",
   "suggestedPrompts": [
-    "Use /n:grill-me to align on this idea before designing",
-    "Use /n:get-ready to resume this repo and verify doc drift",
-    "Use /n:doubt to stress-test our design docs in a fresh context"
+    "Run ngrill-me to align on this idea before designing",
+    "Run nget-ready to resume this repo and verify doc drift",
+    "Run ndoubt to stress-test our design docs in a fresh context"
   ]
 }

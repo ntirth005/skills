@@ -1,7 +1,7 @@
 {
   "name": "n",
   "version": "1.0.0",
-  "description": "Six lifecycle engineering skills (grill-me, design, get-ready, implement, debug, doubt) built around The AI Engineering Protocol.",
+  "description": "Six lifecycle engineering skills (ngrill-me, ndesign, nget-ready, nimplement, ndebug, ndoubt) built around The AI Engineering Protocol.",
   "author": {
     "name": "Naumisharanya Tirth",
     "url": "https://github.com/ntirth005"
@@ -12,7 +12,7 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "n — AI Engineering Skills",
-    "shortDescription": "Six disciplined engineering skills: grill-me, design, get-ready, implement, debug, doubt.",
+    "shortDescription": "Six disciplined engineering skills: ngrill-me, ndesign, nget-ready, nimplement, ndebug, ndoubt.",
     "longDescription": "Engineering workflow skills enforcing cross-component reuse via COMPONENT-MAP.md, static AGENTS.md rules, in-place START.md handoffs, grep-only decisions.tsv history, and Built vs. Proven Live verification gates.",
     "developerName": "Naumisharanya Tirth",
     "category": "Productivity",
@@ -22,9 +22,9 @@
       "Write"
     ],
     "defaultPrompt": [
-      "Run grill-me to refine requirements and check existing repo components",
-      "Run get-ready to audit drift and resume from START.md",
-      "Run doubt to stress-test our design docs before coding"
+      "Run ngrill-me to refine requirements and check existing repo components",
+      "Run nget-ready to audit drift and resume from START.md",
+      "Run ndoubt to stress-test our design docs before coding"
     ]
   }
 }

@@ -1,5 +1,5 @@
 ---
-name: debug
+name: ndebug
 description: >-
   Systematic root-cause debugging for failures, flaky behavior, regressions, and
   slow paths. Enforces stop-the-line, tight red-capable repro loops before
@@ -7,7 +7,7 @@ description: >-
   checks, post-cleanup reality checks, and separate fix commits.
 ---
 
-# debug — Evidence-First Root-Cause Debugging
+# ndebug — Evidence-First Root-Cause Debugging
 
 ## Safety & Protocol Rules (always active)
 - **Announce boundaries (`AGENTS.md §1.2`):** State **"Debugging started"** when entering and **"Debugging ended"** after final cleanup. Stop all feature work until resolved.
