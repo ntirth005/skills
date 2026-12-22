@@ -11,7 +11,8 @@ researches, designs, builds and reports the truth.
 
 **How to use this:** read the nine protocols below. To make an agent follow them, download
 [`AGENTS.md`](AGENTS.md) and put it at the root of your repository (Claude Code, Codex, Cursor, opencode
-and most agents read it automatically).
+and most agents read it automatically), or install the companion workflow skills from
+[`ntirth005/skills`](https://github.com/ntirth005/skills).
 
 ---
 

@@ -8,6 +8,7 @@
   "homepage": "https://github.com/ntirth005/skills",
   "repository": "https://github.com/ntirth005/skills",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": ["engineering", "skills", "design", "debugging", "security", "ui", "protocol"],
   "skills": "./skills"
 }

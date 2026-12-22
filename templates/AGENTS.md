@@ -9,6 +9,7 @@ approves what ships. You, the agent, research, design, build, test and report th
 ## Project (owner fills this in)
 
 - Start file / resume point: `<path, e.g. docs/START.md>`
+- Component map: `<path, e.g. docs/COMPONENT-MAP.md>`
 - Decision log (grep on demand, never read in full): `<path, e.g. docs/decisions.tsv>`
 - Design docs: `<path>`
 - Test command: `<command>`
