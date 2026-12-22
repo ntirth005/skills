@@ -1,15 +1,15 @@
 {
   "name": "skills",
   "displayName": "skills — AI Engineering Protocol",
-  "version": "1.0.0",
-  "description": "Six lifecycle engineering skills (ngrill-me, ndesign, get-ready, nimplement, ndebug, ndoubt) built around The AI Engineering Protocol.",
+  "version": "1.1.0",
+  "description": "Nine AI Engineering Protocol skills built around cross-component reuse, honest gates, and non-generic UI exploration.",
   "author": {
     "name": "Naumisharanya Tirth"
   },
   "homepage": "https://github.com/ntirth005/skills",
   "repository": "https://github.com/ntirth005/skills",
   "license": "MIT",
-  "keywords": ["engineering", "skills", "design", "debugging", "review"],
+  "keywords": ["engineering", "skills", "design", "debugging", "security", "ui", "review"],
   "category": "developer-tools",
   "skills": "./skills/"
 }

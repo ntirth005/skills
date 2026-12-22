@@ -1,8 +1,8 @@
 {
   "name": "skills",
   "displayName": "skills — AI Engineering Protocol",
-  "version": "1.0.0",
-  "description": "Six lifecycle engineering skills (ngrill-me, ndesign, get-ready, nimplement, ndebug, ndoubt) built around cross-component reuse, honest verification gates, and zero-bloat START.md + grep-only decisions.tsv continuity.",
+  "version": "1.1.0",
+  "description": "Nine AI Engineering Protocol skills: a sequential workflow (ngrill-me, ndesign, ndoubt, get-ready, nimplement) plus four independent skills (nexplore, ndebug, nharden, nui) built around cross-component reuse, honest verification gates, and START.md + grep-only decisions.tsv continuity.",
   "author": {
     "name": "Naumisharanya Tirth"
   },
@@ -10,6 +10,6 @@
   "suggestedPrompts": [
     "Run ngrill-me to align on this idea before designing",
     "Run get-ready to resume this repo and verify doc drift",
-    "Run ndoubt to stress-test our design docs in a fresh context"
+    "Run nui to design 3 selectable non-generic UI variants"
   ]
 }

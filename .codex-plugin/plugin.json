@@ -1,7 +1,7 @@
 {
   "name": "skills",
-  "version": "1.0.0",
-  "description": "Six lifecycle engineering skills (ngrill-me, ndesign, get-ready, nimplement, ndebug, ndoubt) built around The AI Engineering Protocol.",
+  "version": "1.1.0",
+  "description": "Nine AI Engineering Protocol skills: sequential workflow (ngrill-me, ndesign, ndoubt, get-ready, nimplement) plus independent tools (nexplore, ndebug, nharden, nui).",
   "author": {
     "name": "Naumisharanya Tirth",
     "url": "https://github.com/ntirth005"
@@ -12,8 +12,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "skills — AI Engineering Protocol",
-    "shortDescription": "Six disciplined engineering skills: ngrill-me, ndesign, get-ready, nimplement, ndebug, ndoubt.",
-    "longDescription": "Engineering workflow skills enforcing cross-component reuse via COMPONENT-MAP.md, static AGENTS.md rules, in-place START.md handoffs, grep-only decisions.tsv history, and Built vs. Proven Live verification gates.",
+    "shortDescription": "Nine disciplined skills: sequential workflow + nexplore, ndebug, nharden, nui.",
+    "longDescription": "Engineering workflow skills enforcing cross-component reuse via COMPONENT-MAP.md, static AGENTS.md rules, in-place START.md handoffs, grep-only decisions.tsv history, Built vs. Proven Live verification, and non-generic selectable UI exploration.",
     "developerName": "Naumisharanya Tirth",
     "category": "Productivity",
     "capabilities": [
@@ -22,9 +22,9 @@
       "Write"
     ],
     "defaultPrompt": [
-      "Run ngrill-me to refine requirements and check existing repo components",
+      "Run ngrill-me to align before designing or check existing repo components",
       "Run get-ready to audit drift and resume from START.md",
-      "Run ndoubt to stress-test our design docs before coding"
+      "Run nharden to verify real runtime behavior, security, and observability"
     ]
   }
 }

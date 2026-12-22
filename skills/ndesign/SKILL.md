@@ -1,8 +1,9 @@
 ---
 name: ndesign
 description: >-
-  Create sequential, concern-separated design docs (docs/01-*.md, 02-*.md, ...)
-  after alignment. Enforces one state authority, deep modules/seams,
+  Use AFTER ngrill-me and BEFORE ndoubt or nimplement to create sequential,
+  concern-separated design docs (docs/01-*.md, 02-*.md, ...) and
+  COMPONENT-MAP.md. Enforces one state authority, deep modules/seams,
   generalization, security/OS boundaries, stronger-model flags, and verifiable
   stages before any code is written.
 ---

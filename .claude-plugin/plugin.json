@@ -1,13 +1,13 @@
 {
   "name": "skills",
-  "version": "1.0.0",
-  "description": "Six lifecycle engineering skills (ngrill-me, ndesign, get-ready, nimplement, ndebug, ndoubt) built around The AI Engineering Protocol: cross-component reuse, honest verification gates, and grep-only decisions.tsv continuity.",
+  "version": "1.1.0",
+  "description": "Nine AI Engineering Protocol skills: sequential workflow (ngrill-me, ndesign, ndoubt, get-ready, nimplement) plus independent tools (nexplore, ndebug, nharden, nui) with cross-component reuse, honest verification gates, and grep-only decisions.tsv continuity.",
   "author": {
     "name": "Naumisharanya Tirth"
   },
   "homepage": "https://github.com/ntirth005/skills",
   "repository": "https://github.com/ntirth005/skills",
   "license": "MIT",
-  "keywords": ["engineering", "skills", "design", "debugging", "code-review", "protocol"],
+  "keywords": ["engineering", "skills", "design", "debugging", "security", "ui", "protocol"],
   "skills": "./skills"
 }

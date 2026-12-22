@@ -1,10 +1,11 @@
 ---
 name: ndebug
 description: >-
-  Systematic root-cause debugging for failures, flaky behavior, regressions, and
-  slow paths. Enforces stop-the-line, tight red-capable repro loops before
-  theorizing, minimal repros, 3-5 falsifiable hypotheses, 2-strike premise
-  checks, post-cleanup reality checks, and separate fix commits.
+  Independent — use ANYTIME something breaks, flakes, regresses, or runs slow
+  (pauses feature work until resolved; follow with ndoubt on tricky fixes if
+  needed). Enforces tight red-capable repro loops before theorizing, minimal
+  repros, 3-5 falsifiable hypotheses, 2-strike premise checks, post-cleanup
+  reality checks, and separate fix commits.
 ---
 
 # ndebug — Evidence-First Root-Cause Debugging

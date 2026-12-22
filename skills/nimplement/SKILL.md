@@ -1,10 +1,11 @@
 ---
 name: nimplement
 description: >-
-  Implement inline plans, mid-term chat work, active design stages, or small
-  refactors. Enforces cross-component reuse checks, optional "web" prior-art
-  search, Context7 versioned API docs, RED-GREEN/batched testing, honest gates,
-  decisions.tsv logging, and asking before committing or pushing.
+  Use AFTER ndesign/ndoubt during an ongoing chat for design stages, real-time
+  chat plans, or small fixes (skip get-ready when already grounded). Enforces
+  cross-component reuse checks, optional "web" prior-art search, Context7
+  versioned API docs, RED-GREEN/batched testing, honest gates, decisions.tsv
+  logging, and asking before committing or pushing.
 ---
 
 # nimplement — Inline & Mid-Term Implementation

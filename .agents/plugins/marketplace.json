@@ -6,8 +6,8 @@
   "plugins": [
     {
       "name": "skills",
-      "version": "1.0.0",
-      "description": "Six disciplined engineering skills (ngrill-me, ndesign, get-ready, nimplement, ndebug, ndoubt) with cross-component reuse and honest verification gates.",
+      "version": "1.1.0",
+      "description": "Nine AI Engineering Protocol skills: sequential workflow + independent exploration, debugging, hardening, and UI variant exploration.",
       "source": {
         "source": "local",
         "path": "./"

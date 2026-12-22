@@ -1,9 +1,9 @@
 ---
 name: get-ready
 description: >-
-  Cold-start a session in any repo: read START.md/resume points, component map,
-  and recent git/decision history; verify whether docs match prior
-  implementations (doc-drift check); preload the next stage; run a two-way
+  Use FIRST in any NEW conversation/context (replaces starting with nimplement)
+  to cold-start a repo: read START.md, component map, and grep/tail of
+  decisions.tsv; audit doc-vs-code drift; preload the next stage; run a two-way
   model-tier check; ask before continuing; and execute directly on approval.
 ---
 

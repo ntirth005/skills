@@ -1,23 +1,23 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "ntirth005",
-  "description": "AI Engineering Protocol skills for structured alignment, concern-separated design, cold-start resume, implementation, debugging, and adversarial review.",
+  "description": "AI Engineering Protocol skills for structured alignment, concern-separated design, cold-start resume, implementation, debugging, adversarial review, exploration, hardening, and UI variant exploration.",
   "owner": {
     "name": "Naumisharanya Tirth"
   },
   "plugins": [
     {
       "name": "skills",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "source": {
         "source": "github",
         "repo": "ntirth005/skills"
       },
-      "description": "Six lifecycle engineering skills (ngrill-me, ndesign, get-ready, nimplement, ndebug, ndoubt) with cross-component reuse checks and honest verification gates.",
+      "description": "Nine AI Engineering Protocol skills covering sequential alignment/design/resume/build and independent exploration, debugging, hardening, and multi-variant UI design.",
       "category": "development",
       "homepage": "https://github.com/ntirth005/skills",
       "license": "MIT",
-      "keywords": ["engineering", "skills", "design", "debugging", "review"]
+      "keywords": ["engineering", "skills", "design", "debugging", "security", "ui", "review"]
     }
   ]
 }

@@ -1,10 +1,11 @@
 ---
 name: ngrill-me
 description: >-
-  Align with the owner before writing design docs or editing code. Uses a
-  single fresh-context subagent for local repo facts and cross-component search,
-  checks real-world GitHub repos/solutions by default (or skips web search with
-  "local"), refines directions, and discusses big decisions one by one.
+  Use FIRST (before ndesign) to align with the owner before writing design docs
+  or editing code. Spawns one fresh-context subagent for local repo facts and
+  cross-component search, checks real-world GitHub repos/solutions by default
+  (or skips web search with "local"), refines directions, and asks one decision
+  at a time.
 ---
 
 # ngrill-me — Understand, Check What Exists, Confirm

@@ -1,10 +1,11 @@
 ---
 name: ndoubt
 description: >-
-  Fresh-context adversarial stress-test for incomplete design docs (before
-  coding) and branches/diffs (before shipping). Probes claims against the real
-  codebase and component map, flags cross-component duplicates and protocol
-  breaches, and stops before any edit or next step until the owner confirms.
+  Use AFTER ndesign (in a fresh context, before coding) to stress-test
+  incomplete design docs, OR AFTER nimplement/ndebug (before shipping) to audit
+  branch diffs. Probes claims against the real codebase and component map, flags
+  cross-component duplicates and protocol breaches, and stops before any edit
+  until the owner confirms.
 ---
 
 # ndoubt — Fresh-Context Adversarial Audit
