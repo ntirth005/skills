@@ -2,10 +2,10 @@
 name: ngrill-me
 description: >-
   Use FIRST (before ndesign) to align with the owner before writing design docs
-  or editing code. Spawns one fresh-context subagent for local repo facts and
-  cross-component search, checks real-world GitHub repos/solutions by default
-  (or skips web search with "local"), refines directions, and asks one decision
-  at a time.
+  or editing code. Proposes one fresh-context scout subagent (per AGENTS.md §7)
+  for local repo facts and cross-component search, checks real-world GitHub
+  repos/solutions by default (or skips web search with "local"), refines
+  directions, and asks one decision at a time.
 ---
 
 # ngrill-me — Understand, Check What Exists, Confirm
@@ -16,13 +16,18 @@ description: >-
 
 ## Workflow
 
-1. **Local repo facts (single fresh-context subagent):**
-   Spawn **one** fresh-context subagent to read `START.md`, component map (if
+1. **Local repo facts (one fresh-context scout, via `AGENTS.md §7` Spawn Plan):**
+   Propose **one** fresh-context scout through the `AGENTS.md §7` Spawn Plan gate
+   (unless standing session approval applies, or run directly here if the owner
+   prefers or spawning is unsupported) to read `START.md`, component map (if
    present), docs, and constraints, **grep** `decisions.tsv` by component or
    topic if tracked (never read the whole log), **and** search across all
    components and shared folders by domain synonyms and core data types—not
    just the active folder—to see if this job (or divergent versions of it)
-   already exists. Never ask the owner for facts you can look up in the repo.
+   already exists. Recommend `standard`+ (`medium`–`high` effort) for
+   cross-component duplicate searches, returning exact terms searched and
+   matched paths (never just `"none found"`). Never ask the owner for facts you
+   can look up in the repo.
 
 2. **Real-world prior-art check (skip only when `local` is passed):**
    - Translate the request into plain outsider keywords and neighboring-field terms.

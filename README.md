@@ -19,10 +19,10 @@ ngrill-me ──▶ ndesign ──▶ ndoubt (fresh context) ──▶ get-ready
 
 | Order | Skill | When to run |
 |---|---|---|
-| 1 | `ngrill-me` | **Before `ndesign`**: align on raw idea/PRD, check sibling repo components + web prior art (`local` flag skips web), ask one decision at a time |
-| 2 | `ndesign` | **After `ngrill-me`, before `ndoubt`/`nimplement`**: write concern-separated `docs/01-*.md` specs + `COMPONENT-MAP.md` + `Reuse vs. New Owner` gate (`web` flag optional) |
+| 1 | `ngrill-me` | **Before `ndesign`**: align on raw idea/PRD, propose a scout (`AGENTS.md §7`) for sibling repo components + web prior art (`local` flag skips web), ask one decision at a time |
+| 2 | `ndesign` | **After `ngrill-me`, before `ndoubt`/`nimplement`**: write concern-separated `docs/01-*.md` specs, one durable milestones/steps doc (boundaries, design refs, risk signals—no model names), `COMPONENT-MAP.md`, and `Reuse vs. New Owner` gate (`web` flag optional) |
 | 3 | `ndoubt` | **After `ndesign` (fresh context, before coding)** or **after `nimplement`/`ndebug` (before shipping)**: adversarial audit that stops before any edit |
-| 4a | `get-ready` | **First in any new conversation/context**: cold-start from `START.md`, component map, `grep`/`tail` on `decisions.tsv`, doc-drift audit, two-way model-tier check, execute on approval |
+| 4a | `get-ready` | **First in any new conversation/context**: cold-start from `START.md`, component map, `grep`/`tail` on `decisions.tsv`, doc-drift audit, active step + linked design refs, two-way model-tier check, execute on approval |
 | 4b | `nimplement` | **After `ndesign`/`ndoubt` in an ongoing chat** (skip `get-ready` when already grounded): repo-wide synonym check, Context7 APIs, `RED → GREEN` / batched tests, commit gate |
 
 ---

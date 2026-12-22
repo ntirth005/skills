@@ -17,7 +17,7 @@ Strict read-only exploration by default. Never edit product code or jump into de
 1. **Ground first (keep it scoped):**
    - Read `START.md`, `COMPONENT-MAP.md` (if present), and `GLOSSARY.md` (if present).
    - If `decisions.tsv` exists, query only via `grep` by component/topic or `tail -n 20`—never read the entire log.
-   - Ask owner permission before spawning a scout subagent (`AGENTS.md §7`) if exploring across a very large multi-component tree.
+   - If exploring across a very large multi-component tree, follow `AGENTS.md §7` (Spawn Plan gate; recommend `standard`+ with `medium`–`high` effort for cross-component overlap scans, returning exact search terms and matched paths—not just `"none found"`).
 
 2. **Separate "How it works" from "Why it exists":**
    - **How (runtime & ownership):** Trace real entry points, state authority, cross-component callers, and layering from live code—not stale docs.
