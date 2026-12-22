@@ -1,5 +1,5 @@
 {
-  "name": "n",
+  "name": "skills",
   "version": "1.0.0",
   "description": "Six lifecycle engineering skills (ngrill-me, ndesign, get-ready, nimplement, ndebug, ndoubt) built around The AI Engineering Protocol.",
   "author": {
@@ -11,7 +11,7 @@
   "license": "MIT",
   "skills": "./skills/",
   "interface": {
-    "displayName": "n — AI Engineering Skills",
+    "displayName": "skills — AI Engineering Protocol",
     "shortDescription": "Six disciplined engineering skills: ngrill-me, ndesign, get-ready, nimplement, ndebug, ndoubt.",
     "longDescription": "Engineering workflow skills enforcing cross-component reuse via COMPONENT-MAP.md, static AGENTS.md rules, in-place START.md handoffs, grep-only decisions.tsv history, and Built vs. Proven Live verification gates.",
     "developerName": "Naumisharanya Tirth",

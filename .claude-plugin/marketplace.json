@@ -7,7 +7,7 @@
   },
   "plugins": [
     {
-      "name": "n",
+      "name": "skills",
       "version": "1.0.0",
       "source": {
         "source": "github",

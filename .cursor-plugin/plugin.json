@@ -1,6 +1,6 @@
 {
-  "name": "n",
-  "displayName": "n — AI Engineering Skills",
+  "name": "skills",
+  "displayName": "skills — AI Engineering Protocol",
   "version": "1.0.0",
   "description": "Six lifecycle engineering skills (ngrill-me, ndesign, get-ready, nimplement, ndebug, ndoubt) built around The AI Engineering Protocol.",
   "author": {

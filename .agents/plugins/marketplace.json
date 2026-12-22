@@ -1,11 +1,11 @@
 {
   "name": "ntirth005",
   "interface": {
-    "displayName": "n — AI Engineering Skills"
+    "displayName": "skills — AI Engineering Protocol"
   },
   "plugins": [
     {
-      "name": "n",
+      "name": "skills",
       "version": "1.0.0",
       "description": "Six disciplined engineering skills (ngrill-me, ndesign, get-ready, nimplement, ndebug, ndoubt) with cross-component reuse and honest verification gates.",
       "source": {

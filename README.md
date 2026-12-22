@@ -1,4 +1,4 @@
-# n — AI Engineering Skills & Protocol
+# skills — AI Engineering Protocol
 
 Six lifecycle skills built around [The AI Engineering Protocol](templates/ai-engineering-protocol.md) and [`AGENTS.md`](templates/AGENTS.md), packaged so **one `skills/` folder** installs natively across Claude Code, OpenAI Codex CLI, Google Antigravity, Cursor, Gemini CLI, and `skills.sh`.
 
@@ -20,14 +20,14 @@ All six skills carry collision-free names (`ngrill-me`, `ndesign`, `get-ready`, 
 ### Claude Code
 ```bash
 /plugin marketplace add ntirth005/skills
-/plugin install n@ntirth005
+/plugin install skills@ntirth005
 ```
-Because these names avoid collisions, Claude Code lets you run the short bare commands directly without a colon prefix: `/ngrill-me`, `/ndesign`, `/get-ready`, `/nimplement`, `/ndebug`, `/ndoubt` (full namespaced form `/n:ngrill-me`, etc., is also available).
+Because these names avoid collisions, Claude Code lets you run the short bare commands directly without a colon prefix: `/ngrill-me`, `/ndesign`, `/get-ready`, `/nimplement`, `/ndebug`, `/ndoubt` (full namespaced form `/skills:ngrill-me`, etc., is also available).
 
 ### OpenAI Codex CLI (v0.122+)
 ```bash
 codex plugin marketplace add ntirth005/skills
-codex plugin add n@ntirth005
+codex plugin add skills@ntirth005
 ```
 Invoke in Codex with `@ngrill-me`, `@ndesign`, `@get-ready`, `@nimplement`, `@ndebug`, `@ndoubt`.
 
@@ -35,7 +35,7 @@ Invoke in Codex with `@ngrill-me`, `@ndesign`, `@get-ready`, `@nimplement`, `@nd
 ```bash
 agy plugin install https://github.com/ntirth005/skills.git
 ```
-*(Plugin installs namespace under `/n:<skill>`; standalone `.agents/skills/` or `npx skills add` installs use `/ngrill-me`, `/get-ready`, etc. directly.)*
+*(Plugin installs namespace under `/skills:<skill>`; standalone `.agents/skills/` or `npx skills add` installs use `/ngrill-me`, `/get-ready`, etc. directly.)*
 
 ### Gemini CLI
 ```bash

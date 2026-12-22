@@ -1,6 +1,6 @@
 {
-  "name": "n",
-  "displayName": "n — AI Engineering Protocol Skills",
+  "name": "skills",
+  "displayName": "skills — AI Engineering Protocol",
   "version": "1.0.0",
   "description": "Six lifecycle engineering skills (ngrill-me, ndesign, get-ready, nimplement, ndebug, ndoubt) built around cross-component reuse, honest verification gates, and zero-bloat START.md + grep-only decisions.tsv continuity.",
   "author": {
