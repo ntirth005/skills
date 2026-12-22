@@ -1,7 +1,7 @@
 {
   "name": "n",
   "version": "1.0.0",
-  "description": "Six lifecycle engineering skills (ngrill-me, ndesign, nget-ready, nimplement, ndebug, ndoubt) built around The AI Engineering Protocol: cross-component reuse, honest verification gates, and grep-only decisions.tsv continuity.",
+  "description": "Six lifecycle engineering skills (ngrill-me, ndesign, get-ready, nimplement, ndebug, ndoubt) built around The AI Engineering Protocol: cross-component reuse, honest verification gates, and grep-only decisions.tsv continuity.",
   "author": {
     "name": "Naumisharanya Tirth"
   },

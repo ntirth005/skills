@@ -1,5 +1,5 @@
 ---
-name: nget-ready
+name: get-ready
 description: >-
   Cold-start a session in any repo: read START.md/resume points, component map,
   and recent git/decision history; verify whether docs match prior
@@ -7,7 +7,7 @@ description: >-
   model-tier check; ask before continuing; and execute directly on approval.
 ---
 
-# nget-ready — New-Context Resume, Drift Audit & Stage Execution
+# get-ready — New-Context Resume, Drift Audit & Stage Execution
 
 Strict read-only check until the owner explicitly approves continuing.
 

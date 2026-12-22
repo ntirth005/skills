@@ -13,7 +13,7 @@
         "source": "github",
         "repo": "ntirth005/skills"
       },
-      "description": "Six lifecycle engineering skills (ngrill-me, ndesign, nget-ready, nimplement, ndebug, ndoubt) with cross-component reuse checks and honest verification gates.",
+      "description": "Six lifecycle engineering skills (ngrill-me, ndesign, get-ready, nimplement, ndebug, ndoubt) with cross-component reuse checks and honest verification gates.",
       "category": "development",
       "homepage": "https://github.com/ntirth005/skills",
       "license": "MIT",
