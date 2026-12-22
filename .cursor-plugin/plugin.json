@@ -1,0 +1,15 @@
+{
+  "name": "n",
+  "displayName": "n — AI Engineering Skills",
+  "version": "1.0.0",
+  "description": "Six lifecycle engineering skills (grill-me, design, get-ready, implement, debug, doubt) built around The AI Engineering Protocol.",
+  "author": {
+    "name": "Naumisharanya Tirth"
+  },
+  "homepage": "https://github.com/ntirth005/skills",
+  "repository": "https://github.com/ntirth005/skills",
+  "license": "MIT",
+  "keywords": ["engineering", "skills", "design", "debugging", "review"],
+  "category": "developer-tools",
+  "skills": "./skills/"
+}

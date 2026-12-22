@@ -1,0 +1,22 @@
+{
+  "name": "ntirth005",
+  "interface": {
+    "displayName": "n — AI Engineering Skills"
+  },
+  "plugins": [
+    {
+      "name": "n",
+      "version": "1.0.0",
+      "description": "Six disciplined engineering skills (grill-me, design, get-ready, implement, debug, doubt) with cross-component reuse and honest verification gates.",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
